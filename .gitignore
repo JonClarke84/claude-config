@@ -1,0 +1,29 @@
+# Generated runtime data
+debug/
+projects/
+cache/
+telemetry/
+statsig/
+shell-snapshots/
+file-history/
+paste-cache/
+backups/
+tasks/
+teams/
+todos/
+plans/
+chrome/
+
+# Generated files
+history.jsonl
+stats-cache.json
+policy-limits.json
+security_warnings_state_*.json
+
+# Generated plugin data
+plugins/cache/
+plugins/marketplaces/
+plugins/.install-manifests/
+plugins/install-counts-cache.json
+plugins/known_marketplaces.json
+plugins/blocklist.json

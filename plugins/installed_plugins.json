@@ -1,0 +1,165 @@
+{
+  "version": 2,
+  "plugins": {
+    "typescript-lsp@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "/Users/jonathan.clarke/.claude/plugins/cache/claude-plugins-official/typescript-lsp/1.0.0",
+        "version": "1.0.0",
+        "installedAt": "2026-01-19T11:59:47.704Z",
+        "lastUpdated": "2026-01-19T11:59:47.704Z",
+        "gitCommitSha": "96276205880a60fd66bbae981f5ab568e70c4cbf"
+      }
+    ],
+    "lua-lsp@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "/Users/jonathan.clarke/.claude/plugins/cache/claude-plugins-official/lua-lsp/1.0.0",
+        "version": "1.0.0",
+        "installedAt": "2026-01-19T12:00:48.772Z",
+        "lastUpdated": "2026-01-19T12:00:48.772Z",
+        "gitCommitSha": "96276205880a60fd66bbae981f5ab568e70c4cbf"
+      }
+    ],
+    "feature-dev@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "/Users/jonathan.clarke/.claude/plugins/cache/claude-plugins-official/feature-dev/bd041495bd2a",
+        "version": "bd041495bd2a",
+        "installedAt": "2026-01-19T12:01:21.735Z",
+        "lastUpdated": "2026-03-11T09:07:53.253Z",
+        "gitCommitSha": "96276205880a60fd66bbae981f5ab568e70c4cbf"
+      }
+    ],
+    "spec@holidayextras-ai-marketplace": [
+      {
+        "scope": "user",
+        "installPath": "/Users/jonathan.clarke/.claude/plugins/cache/holidayextras-ai-marketplace/spec/1.1.0",
+        "version": "1.1.0",
+        "installedAt": "2026-01-28T10:19:51.593Z",
+        "lastUpdated": "2026-01-28T10:19:51.593Z",
+        "gitCommitSha": "731962dd6593dcedd6fe199077963a661f1f2cee"
+      }
+    ],
+    "microfrontend-pr@holidayextras-ai-marketplace": [
+      {
+        "scope": "user",
+        "installPath": "/Users/jonathan.clarke/.claude/plugins/cache/holidayextras-ai-marketplace/microfrontend-pr/1.0.0",
+        "version": "1.0.0",
+        "installedAt": "2026-01-28T10:29:49.080Z",
+        "lastUpdated": "2026-01-28T10:29:49.080Z",
+        "gitCommitSha": "731962dd6593dcedd6fe199077963a661f1f2cee"
+      }
+    ],
+    "microfrontend-test-writer@holidayextras-ai-marketplace": [
+      {
+        "scope": "user",
+        "installPath": "/Users/jonathan.clarke/.claude/plugins/cache/holidayextras-ai-marketplace/microfrontend-test-writer/1.0.0",
+        "version": "1.0.0",
+        "installedAt": "2026-01-30T10:33:00.522Z",
+        "lastUpdated": "2026-01-30T10:33:00.522Z",
+        "gitCommitSha": "836bde442097c09106ff4b376b065ca91e3f566d"
+      }
+    ],
+    "frontend-design@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "/Users/jonathan.clarke/.claude/plugins/cache/claude-plugins-official/frontend-design/bd041495bd2a",
+        "version": "bd041495bd2a",
+        "installedAt": "2026-02-06T12:39:14.772Z",
+        "lastUpdated": "2026-03-11T09:07:53.243Z",
+        "gitCommitSha": "236752ad9ab36029b648bfd94707944760242768"
+      }
+    ],
+    "plugin-dev@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "/Users/jonathan.clarke/.claude/plugins/cache/claude-plugins-official/plugin-dev/bd041495bd2a",
+        "version": "bd041495bd2a",
+        "installedAt": "2026-02-11T16:49:19.766Z",
+        "lastUpdated": "2026-03-11T09:07:53.316Z",
+        "gitCommitSha": "2cd88e7947b7382e045666abee790c7f55f669f3"
+      }
+    ],
+    "playground@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "/Users/jonathan.clarke/.claude/plugins/cache/claude-plugins-official/playground/bd041495bd2a",
+        "version": "bd041495bd2a",
+        "installedAt": "2026-03-02T11:48:36.258Z",
+        "lastUpdated": "2026-03-11T09:07:53.282Z",
+        "gitCommitSha": "55b58ec6e5649104f926ba7558b567dc8d33c5ff"
+      }
+    ],
+    "gopls-lsp@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "/Users/jonathan.clarke/.claude/plugins/cache/claude-plugins-official/gopls-lsp/1.0.0",
+        "version": "1.0.0",
+        "installedAt": "2026-03-02T11:49:29.514Z",
+        "lastUpdated": "2026-03-02T11:49:29.514Z",
+        "gitCommitSha": "55b58ec6e5649104f926ba7558b567dc8d33c5ff"
+      }
+    ],
+    "pr-review-toolkit@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "/Users/jonathan.clarke/.claude/plugins/cache/claude-plugins-official/pr-review-toolkit/bd041495bd2a",
+        "version": "bd041495bd2a",
+        "installedAt": "2026-03-02T11:49:29.538Z",
+        "lastUpdated": "2026-03-11T09:07:53.281Z",
+        "gitCommitSha": "55b58ec6e5649104f926ba7558b567dc8d33c5ff"
+      }
+    ],
+    "security-guidance@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "/Users/jonathan.clarke/.claude/plugins/cache/claude-plugins-official/security-guidance/bd041495bd2a",
+        "version": "bd041495bd2a",
+        "installedAt": "2026-03-02T11:49:29.546Z",
+        "lastUpdated": "2026-03-11T09:07:53.251Z",
+        "gitCommitSha": "55b58ec6e5649104f926ba7558b567dc8d33c5ff"
+      }
+    ],
+    "code-simplifier@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "/Users/jonathan.clarke/.claude/plugins/cache/claude-plugins-official/code-simplifier/1.0.0",
+        "version": "1.0.0",
+        "installedAt": "2026-03-02T11:49:29.559Z",
+        "lastUpdated": "2026-03-02T11:49:29.559Z",
+        "gitCommitSha": "55b58ec6e5649104f926ba7558b567dc8d33c5ff"
+      }
+    ],
+    "superpowers@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "/Users/jonathan.clarke/.claude/plugins/cache/claude-plugins-official/superpowers/5.0.1",
+        "version": "5.0.1",
+        "installedAt": "2026-03-02T11:49:30.176Z",
+        "lastUpdated": "2026-03-11T09:07:54.240Z",
+        "gitCommitSha": "e4a2375cb705ca5800f0833528ce36a3faf9017a"
+      }
+    ],
+    "microfrontend-code-simplifier@holidayextras-ai-marketplace": [
+      {
+        "scope": "user",
+        "installPath": "/Users/jonathan.clarke/.claude/plugins/cache/holidayextras-ai-marketplace/microfrontend-code-simplifier/1.1.0",
+        "version": "1.1.0",
+        "installedAt": "2026-03-04T08:58:09.041Z",
+        "lastUpdated": "2026-03-04T08:58:09.041Z",
+        "gitCommitSha": "758ec69e086ccb602070d33936573d157e373546"
+      }
+    ],
+    "code-factory@holidayextras-ai-marketplace": [
+      {
+        "scope": "user",
+        "installPath": "/Users/jonathan.clarke/.claude/plugins/cache/holidayextras-ai-marketplace/code-factory/1.0.0",
+        "version": "1.0.0",
+        "installedAt": "2026-03-06T11:16:22.257Z",
+        "lastUpdated": "2026-03-06T11:16:22.257Z",
+        "gitCommitSha": "b99dbb718b1fa30b47333cc5f89ef7e76caea802"
+      }
+    ]
+  }
+}
